@@ -1,37 +1,36 @@
 # Chris Bertrand
 
-**I design and build software, websites, and the systems behind them.**
+**Process and systems consultant in Toronto. I design how work works.**
 
-I build the tools and systems that quietly run a business — the kind people reach for, not the kind that gathers dust. I work end to end: designing how it should feel, building the thing itself, and wiring up the systems that keep it running.
+I map how work really moves, then build the portals, trackers and websites that keep it working. Fifteen years in operations first, software second.
 
-### `// what I build`
+### `// recent work`
 
-- **Websites & web apps** — modern, fast, responsive sites and applications, designed and coded to fit the way people actually work.
-- **Internal tools & automation** — portals, dashboards, and the quiet little tools that take busywork off someone's plate.
-- **Systems & delivery** — I scope it, plan it, and run the build like a project, so what we make ships on time and actually lands.
+- **[The Value Web](https://chrisbertrand.ca/work/value-web/)**. Moved a global association off rented software and onto a platform they own, in under 90 days from signature. 112 members migrated, under five minutes of downtime. Live at [tavws.org](https://tavws.org).
+- **[An event staffing company](https://chrisbertrand.ca/work/events-desk/)**. One platform from first request to final timesheet. A new website, five desks, a staff desk that sorts shared inboxes, and API integration with NextCrew. In testing, launching mid-December.
+- **[Glowlist](https://glowlist.ca)**. My own product for festivals, night markets and after-hours events. Tickets, vendors, payments and safety in one place. In early access.
 
-### `// currently`
+### `// how I work`
 
-- Building a self-hosted platform that runs my consultancy end to end — CRM, client portal, invoicing, proposals, and project management — on a lightweight web stack with Supabase behind it (Postgres, row-level security, Edge Functions, realtime).
-- Prototyping a cashless event platform: guests pay, order, and explore from their phones while staff run the floor from a companion console. Built for one real night at a major cultural institution; the bones are white-label.
-- Client builds: member platforms, ops tooling, and the systems behind them.
+1. **Observe** how the work really moves.
+2. **Map** it so everyone sees the same picture.
+3. **Build** the smallest tool that fixes the real problem.
+4. **Refresh** it as the team grows.
 
 ### `// how I got here`
 
-An unusual route. My foundation is life sciences and biochemistry — systems thinking, evidence, process. From there, 15+ years of project management in design-build architecture and engineering, delivering complex biomedical and radiopharmaceutical facilities across Canada, where precision and compliance are not optional. Now I bring that same rigor to software and the web.
-
 ```text
-// origin     life sciences — systems, evidence, process
-// 15+ yrs    design-build A&E · delivering complex facilities
-// now        software, web & the systems behind them
+// 01  life sciences             vaccine manufacturing
+// 02  architecture & eng.       practice management, 3 to 85 people
+// 03  software                  Digital Dreamer
 ```
 
 ### `// tools I reach for`
 
-HTML · CSS · JavaScript · Python · SQL · Supabase (Postgres, RLS, Edge Functions) · Node tooling · and a project manager's habit of testing before shipping.
+HTML · CSS · JavaScript · Python · SQL · Supabase (Postgres, row-level security, Edge Functions) · Node tooling
 
 ### `// where to find me`
 
-Most of my work lives in private client repos — the case studies are on my site.
+Most of my work lives in private client repos. The case studies and field notes are on my site.
 
-**[chrisbertrand.ca](https://chrisbertrand.ca)** · [info@chrisbertrand.ca](mailto:info@chrisbertrand.ca) · Based in Canada
+**[chrisbertrand.ca](https://chrisbertrand.ca)** · [LinkedIn](https://www.linkedin.com/in/chrisbertranddd/) · [discovery@chrisbertrand.ca](mailto:discovery@chrisbertrand.ca) · Toronto
